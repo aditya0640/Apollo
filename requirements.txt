@@ -1,7 +1,6 @@
 streamlit
 openai
-chromadb==0.4.24
-numpy<2.0
+chromadb
 plotly
 pandas
 python-dotenv
