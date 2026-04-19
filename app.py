@@ -589,7 +589,7 @@ hr { border: none; border-top: 1px solid #e8e5e0 !important; margin: 20px 0 !imp
 
 # ─── SESSION STATE ────────────────────────────────────────────────────
 if "role" not in st.session_state:
-    st.session_state.role = "doctor"          # "doctor" | "nurse"
+    st.session_state.role = "nurse"           # "doctor" | "nurse"
 if "page" not in st.session_state:
     st.session_state.page = "dashboard"
 if "selected_patient" not in st.session_state:
